@@ -1,0 +1,20 @@
+[
+  {"id":"executive-green","name":"Executive Green","filters":"left","kpi":"icon",
+   "vars":{"bg":"#f2f6f3","surface":"#ffffff","header":"#04401c","headerInk":"#ffffff","ink":"#15241b","muted":"#55675c","line":"#dde6e0","primary":"#0f6b34","soft":"#e3f1e8"},
+   "palette":["#12833f","#2f4fb0","#d98e04","#7a5ea8","#1f9fb5"]},
+  {"id":"soft-mint","name":"Soft Mint","filters":"top","kpi":"spark",
+   "vars":{"bg":"#f7f5ef","surface":"#ffffff","header":"#f7f5ef","headerInk":"#1d3a2d","ink":"#1d3a2d","muted":"#5e6f66","line":"#e7e4d9","primary":"#2f7d58","soft":"#e6f2eb"},
+   "palette":["#3f9a6b","#d9a514","#1f74a8","#c56a4a","#7a68c4"]},
+  {"id":"corporate-navy","name":"Corporate Navy","filters":"top","kpi":"plain",
+   "vars":{"bg":"#04214f","surface":"#ffffff","header":"#04214f","headerInk":"#ffffff","ink":"#0c1f42","muted":"#52627f","line":"#dfe5ef","primary":"#1a4fa3","soft":"#e6eefa"},
+   "palette":["#1f5fbf","#1a9fc4","#6a4fb3","#d98324","#2e8f6f"]},
+  {"id":"royal-blue","name":"Royal Blue","filters":"right","kpi":"plain",
+   "vars":{"bg":"#eef2fb","surface":"#ffffff","header":"#1f3a8a","headerInk":"#ffffff","ink":"#152244","muted":"#56637f","line":"#d9e0f0","primary":"#2747b5","soft":"#e4eafb"},
+   "palette":["#2747b5","#3f9e3a","#8a55b5","#d9821b","#1c9ab0"]},
+  {"id":"ocean-teal","name":"Ocean Teal","filters":"right","kpi":"edge",
+   "vars":{"bg":"#edf4f6","surface":"#ffffff","header":"#07546b","headerInk":"#ffffff","ink":"#0e2c36","muted":"#4f6770","line":"#d5e2e6","primary":"#05627c","soft":"#dff0f4"},
+   "palette":["#007a99","#b5532a","#6a5fb8","#c08a10","#2f8f5b"]},
+  {"id":"midnight","name":"Midnight","filters":"left","kpi":"icon","dark":true,
+   "vars":{"bg":"#0b1120","surface":"#141b2d","header":"#141b2d","headerInk":"#f1f5fd","ink":"#eef2fb","muted":"#a3aec4","line":"#28324a","primary":"#5aa0f2","soft":"#1d2a45"},
+   "palette":["#3987e5","#199e70","#c98500","#9085e9","#d55181"]}
+]

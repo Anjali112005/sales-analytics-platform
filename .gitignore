@@ -1,0 +1,10 @@
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.local
+*.log
+.DS_Store
