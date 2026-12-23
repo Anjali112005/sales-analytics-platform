@@ -2,6 +2,10 @@
 
 Upload a sales spreadsheet and get an interactive dashboard, written insights, a Copilot that answers questions about the data, and reports ready to share.
 
+**Live demo:** https://sales-analytics-platform-five.vercel.app/
+
+The free server sleeps when unused, so the first request can take about a minute.
+
 ![React](https://img.shields.io/badge/React-19-149eca) ![FastAPI](https://img.shields.io/badge/FastAPI-Python_3.12+-009688) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-13aa52) ![Pandas](https://img.shields.io/badge/Pandas-3-150458) ![Gemini](https://img.shields.io/badge/Google-Gemini_API-4285f4)
 
 ![Sales dashboard](docs/screenshots/dashboard.png)
@@ -237,7 +241,7 @@ sales-analytics-platform/
 │       └── lib/                     API client, formats, themes
 ├── sample_data/                     Clean, messy and US-format files
 ├── docs/screenshots/
-└── render.yaml                      Render deployment settings
+└── plan: free                      Render deployment settings
 ```
 
 ## Testing
