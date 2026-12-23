@@ -288,4 +288,4 @@ Then set `CORS_ORIGINS` on Render to the Vercel address.
 **Neelam Anjali**, B.Tech Computer Science and Engineering
 
 GitHub: [@Anjali112005](https://github.com/Anjali112005)
-LinkedinL [ANJALI NEELAM](https://www.linkedin.com/in/anjali-neelam-a1a1422a6/)
+Linkedin: [ANJALI NEELAM](https://www.linkedin.com/in/anjali-neelam-a1a1422a6/)
